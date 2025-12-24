@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #0d0d0d, #1a1a1a);
+    color: #e0e0e0;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+h1.x {
+    text-align: center;
+    font-size: 3rem;
+    color: #00ccff;
+    margin-bottom: 60px;
+    text-shadow: 4px 4px 15px rgba(0,0,0,0.8);
+}
+
+/* Planet sections */
+section.planet {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 100px;
+    border-left: 5px solid #00ccff;
+    padding-left: 20px;
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 1s ease;
+}
+
+/* Planet images */
+section.planet img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.7);
+    flex-shrink: 0;
+}
+
+section.planet img:hover {
+    transform: scale(1.08);
+    transition: 0.4s ease-in-out;
+}
+
+/* Content */
+section.planet .content {
+    max-width: 700px;
+}
+
+/* Glow titles for planets */
+h1.glow {
+    text-shadow: 0 0 10px #00ccff, 0 0 20px #00ccff, 0 0 30px #0099ff;
+    color: #00e6ff;
+}
+
+/* Subtitles */
+h2 {
+    font-size: 1.5rem;
+    color: #00e6ff;
+    margin: 10px 0;
+    font-style: italic;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1.1rem;
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #333;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Scroll animation */
+section.planet.show {
+    opacity: 1;
+    transform: translateX(0);
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Encyclopedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header-main">
+        <h1>Welcome to Beheira Students' Union Council</h1>
+        <p>نحن لا نمثل الطلبه فقط ,, بل نعلي اصواتهم</p>
+    </header>
+
+    <hr>
+
+       <section class="description">
+        <h2>What Is This Encyclopedia?</h2>
+        <p>We’re thrilled to have you join a vibrant, empowering community where leadership meets innovation. Get ready to shape decisions, organize events, and unleash your potential. Let’s start this amazing journey .</p>
+        </section>
+        <section class="description">
+            <h2>Who are we</h2>
+            <p> نحن كيان طلابي رسمي , نؤمن ان الطالب ليس مجرد متلق بل شريك في التغيير وصناعة القرار , نتعاون معا على تمكين الطلبه و اكتشاف القيادات وبناء جيل واع قادر عللا التاثير الايجابي في مجتمعه</p>
+        </section>
+        <section class="description">
+            <h2>Our Vision</h2>
+            <p>طالب واع ,, صوت مسموع,, وتاثير حقيقي</p>
+        </section>
+        <section class="description">
+            <h2>Our Mission</h2>
+            <p>تمكين الطلبه وخلق مساحه حقيقيه للمشاركه والتعبير</p>
+        </section>
+
+    <!-- Navigation -->
+    <nav class="nav-main">
+        <a href="planets.html" class="nav-link">About Us</a>
+    </nav>
+
+ 
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 – Created by Ziad</p>
+    </footer>
+
+    <!-- Scroll Animation Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('section');
+
+            window.addEventListener('scroll', () => {
+                const triggerBottom = window.innerHeight * 0.85;
+
+                sections.forEach(section => {
+                    const sectionTop = section.getBoundingClientRect().top;
+
+                    if (sectionTop < triggerBottom) {
+                        section.classList.add('show');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
